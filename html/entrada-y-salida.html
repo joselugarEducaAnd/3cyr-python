@@ -81,8 +81,7 @@ print(&quot;¡Hola, &quot; + nombre + &quot;!&quot;)</code></pre>
 <p>Al pulsar <strong>Run</strong>, el programa se para y espera. Haz clic en la TERMINAL, escribe tu respuesta y pulsa <kbd>Enter</kbd> (marca 1):</p>
 <p style="text-align:center"><img src="../content/resources/py_op_input.png" alt="Programa que pregunta el nombre; en la TERMINAL el usuario ha escrito Alex y el programa responde ¡Hola, Alex!" style="max-width:900px;width:100%;height:auto"><a class="ampliar-fig" href="../content/resources/py_op_input.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>
 
-<div class="bloque bloque-nota">
-  <p class="bloque-titulo">¡Error muy común! <code>input()</code> siempre da texto</p>
+<h2>Convertir en número: <code>int()</code> y <code>float()</code></h2>
   <p>Aunque escribas un número, <code>input()</code> te da <strong>texto</strong>. Mira lo que pasa si escribes <code>2</code> aquí:</p>
   <pre><code>a = input(&quot;Escribe un número: &quot;)
 print(a + a)          # Muestra: 22   (ha pegado dos textos, no ha sumado)</code></pre>
@@ -94,10 +93,9 @@ print(a + a)          # Muestra: 22   (ha pegado dos textos, no ha sumado)</code
   <pre><code>edad = int(input(&quot;¿Cuántos años tienes? &quot;))
 print(&quot;El año que viene tendrás&quot;, edad + 1)</code></pre>
   <p>La primera línea se lee de dentro afuera: <code>input()</code> pregunta, <code>int()</code> convierte la respuesta en número y <code>=</code> lo guarda en <code>edad</code>. <strong>Solo se convierten los números.</strong> Un nombre es texto y se queda como está.</p>
-</div>
 
 <h2>Los dos errores de esta página</h2>
-<p><strong>Sumar texto y número.</strong> Si olvidas convertir y haces una cuenta, Python se queja con un <code>TypeError</code> («tipo equivocado»): «solo puedo unir texto con texto». La marca 1 es lo que escribió el usuario; la 2, la última línea, que dice el tipo de error.</p>
+<p><strong>Sumar texto y número.</strong> Si olvidas convertir y haces una cuenta, Python se queja con un <code>TypeError</code> («tipo equivocado»): «solo puedo unir texto con texto». En el mensaje, <code>str</code> quiere decir texto, e <code>int</code>, número entero. La marca 1 es lo que escribió el usuario; la 2, la última línea, que dice el tipo de error.</p>
 <p style="text-align:center"><img src="../content/resources/py_err_type.png" alt="Error TypeError: can only concatenate str (not int) to str al hacer a + 1 con a leído con input" style="max-width:900px;width:100%;height:auto"><a class="ampliar-fig" href="../content/resources/py_err_type.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>
 <p><strong>Convertir algo que no es un número.</strong> Si el programa usa <code>int()</code> y el usuario escribe una palabra, sale un <code>ValueError</code> («valor que no sirve»): no puede convertir <code>quince</code> en número. El programa está bien: hay que volver a ejecutarlo y escribir <code>15</code>. Marca 1: lo que se escribió; marca 2: el tipo de error.</p>
 <p style="text-align:center"><img src="../content/resources/py_err_value.png" alt="Error ValueError: invalid literal for int() with base 10: quince al escribir una palabra donde se esperaba un número" style="max-width:900px;width:100%;height:auto"><a class="ampliar-fig" href="../content/resources/py_err_value.png" target="_blank" rel="noopener" style="display:block;width:max-content;margin:.25rem auto .75rem;font-size:.85em">Ampliar</a></p>

@@ -97,6 +97,7 @@ print(&quot;Aprobados:&quot;, aprobados)      # Aprobados: 3</code></pre>
 </div>
 
 <h2>Controlar el bucle: <code>break</code> y <code>continue</code></h2>
+<p>A veces no hace falta dar todas las vueltas, o quieres saltarte alguna. Para eso hay dos órdenes que se escriben dentro del bucle, casi siempre dentro de un <code>if</code>:</p>
 <ul>
   <li><code>break</code>: <strong>sale</strong> del bucle inmediatamente.</li>
   <li><code>continue</code>: <strong>salta</strong> al siguiente número sin ejecutar el resto de esa vuelta.</li>
@@ -105,6 +106,11 @@ print(&quot;Aprobados:&quot;, aprobados)      # Aprobados: 3</code></pre>
     if num % 3 == 0:
         continue        # se salta los múltiplos de 3
     print(num)</code></pre>
+<pre><code>for num in range(1, 21):
+    if num == 5:
+        break           # al llegar al 5, sale del bucle
+    print(num)
+# Muestra 1, 2, 3 y 4</code></pre>
 
 <h2>Bucles anidados</h2>
 <p>Un <code>for</code> puede ir dentro de otro. El de dentro se repite entero por cada vuelta del de fuera:</p>

@@ -68,10 +68,11 @@
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">¡Ojo con los decimales!</p>
   <p>En Python la parte decimal va detrás de un <strong>punto</strong>, nunca de una coma: se escribe <code>3.14</code>, no <code>3,14</code>.</p>
-  <p>A veces Python enseña un decimal con una cola rara: <code>30 - 23.99</code> sale <code>6.010000000000002</code>. Está bien: el ordenador guarda algunos decimales con un error minúsculo. Si quieres verlo limpio, redondea: <code>round(30 - 23.99, 2)</code> da <code>6.01</code>.</p>
 </div>
 
 <h2>Operaciones matemáticas</h2>
+<p>Python hace las cuatro operaciones de siempre y dos más que sirven para repartir. Si repartes 23 cromos entre 4 amigos, a cada uno le tocan 5 y sobran 3. En Python, <code>23 // 4</code> da <code>5</code>: es la <strong>división entera</strong>, que se queda sin los decimales. Y <code>23 % 4</code> da <code>3</code>: es el <strong>resto</strong>, lo que sobra al repartir. Ojo: en Python, <code>%</code> no quiere decir «por ciento».</p>
+<p>En la tabla tienes todos los operadores: en la primera columna, el símbolo que escribes; en la segunda, la operación que hace; en la tercera, un ejemplo con su resultado. Tenla a mano para las tareas.</p>
 <table class="tabla-datos">
   <thead><tr><th>Símbolo</th><th>Operación</th><th>Ejemplo</th></tr></thead>
   <tbody>
@@ -85,6 +86,10 @@
   </tbody>
 </table>
 <p>Para redondear un número decimal usamos <code>round()</code>. Por ejemplo <code>round(3.14159, 2)</code> da <code>3.14</code> (dos decimales).</p>
+<p>A veces Python enseña un decimal con una cola rara: <code>30 - 23.99</code> sale <code>6.010000000000002</code>. Está bien: el ordenador guarda algunos decimales con un error minúsculo. Si quieres verlo limpio, redondea: <code>round(30 - 23.99, 2)</code> da <code>6.01</code>.</p>
+<h3>El orden de las operaciones</h3>
+<p>Python sigue el mismo orden que en matemáticas: primero las potencias, después las multiplicaciones y divisiones, y al final las sumas y restas. Por eso <code>2 + 3 * 4</code> da <code>14</code>, no <code>20</code>. Si quieres que la suma se haga antes, ponla entre paréntesis: <code>(2 + 3) * 4</code> da <code>20</code>. Te hará falta para una media: primero se suman todos los valores, entre paréntesis, y después se divide.</p>
+<p>Fíjate también en que la división <code>/</code> da siempre un número decimal, aunque sea exacta: <code>8 / 2</code> da <code>4.0</code>, no <code>4</code>.</p>
 
 <h2>Variables: cajas con nombre</h2>
 <p>Una <strong>variable</strong> es una caja donde guardas un dato con un <strong>nombre</strong>. Para guardar un valor se usa el signo <code>=</code>:</p>

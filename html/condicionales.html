@@ -60,7 +60,7 @@
 </div>
 
 <h2>Verdadero o falso: el tipo booleano</h2>
-<p>Una <strong>condición</strong> es algo que solo puede ser <strong>verdadero</strong> (<code>True</code>) o <strong>falso</strong> (<code>False</code>). Para construir condiciones comparamos valores con estos operadores:</p>
+<p>Una <strong>condición</strong> es algo que solo puede ser <strong>verdadero</strong> (<code>True</code>) o <strong>falso</strong> (<code>False</code>); a este tipo de dato, que solo tiene esos dos valores, se le llama <strong>booleano</strong>. Por ejemplo, si <code>temperatura = 30</code>, la condición <code>temperatura &gt; 25</code> es <code>True</code> y <code>temperatura == 20</code> es <code>False</code>. Para construir condiciones comparamos valores con los operadores de la tabla: en la primera columna, el símbolo; en la segunda, la pregunta que hace.</p>
 <table class="tabla-datos">
   <thead><tr><th>Operador</th><th>Significado</th></tr></thead>
   <tbody>
@@ -74,15 +74,13 @@
 </table>
 <p>Y para combinar condiciones tenemos los operadores lógicos <code>and</code> (y: se cumplen las dos), <code>or</code> (o: se cumple al menos una) y <code>not</code> (no: lo contrario):</p>
 <pre><code>dia = &quot;sábado&quot;
-if dia == &quot;sábado&quot; or dia == &quot;domingo&quot;:
-    print(&quot;Fin de semana&quot;)          # basta con que se cumpla una
+# con or basta con que se cumpla una:
+print(dia == &quot;sábado&quot; or dia == &quot;domingo&quot;)   # True
 
-nota = 7
-if nota &gt;= 0 and nota &lt;= 10:
-    print(&quot;Nota válida&quot;)            # tienen que cumplirse las dos
-else:
-    print(&quot;Esa nota no existe&quot;)</code></pre>
-<p>Fíjate en dos detalles: cada lado del <code>or</code> es una comparación completa (<code>dia == "domingo"</code>, no solo <code>"domingo"</code>), y las <strong>palabras se comparan entre comillas</strong>: <code>dia == "sábado"</code>.</p>
+nota = 12
+# con and tienen que cumplirse las dos:
+print(nota &gt;= 0 and nota &lt;= 10)    # False: 12 se pasa de 10</code></pre>
+<p>Fíjate en dos detalles: cada lado del <code>or</code> es una comparación completa (<code>dia == "domingo"</code>, no solo <code>"domingo"</code>), y las <strong>palabras se comparan entre comillas</strong>: <code>dia == "sábado"</code>. Y otro más: Python distingue mayúsculas de minúsculas, así que <code>"Sábado" == "sábado"</code> es <code>False</code>. Ahora verás cómo se usan estas condiciones para que el programa decida.</p>
 
 <h2>La sentencia <code>if</code> / <code>else</code></h2>
 <pre><code>edad = int(input(&quot;Escribe tu edad: &quot;))
