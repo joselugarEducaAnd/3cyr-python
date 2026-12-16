@@ -68,7 +68,7 @@ while numero &lt;= 5:
 <p>Antes de cada vuelta, Python comprueba la condición: si se cumple, entra; si no, el bucle termina y sigue con lo que hay debajo.</p>
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">Cuidado con el bucle infinito</p>
-  <p>Dentro del <code>while</code> tiene que haber algo que, tarde o temprano, haga que la condición deje de cumplirse (en el ejemplo, <code>numero = numero + 1</code>). Si no, el bucle no termina nunca y el editor se queda colgado: recarga la página (perderás lo que no hayas guardado).</p>
+  <p>Dentro del <code>while</code> tiene que haber algo que, tarde o temprano, haga que la condición deje de cumplirse (en el ejemplo, <code>numero = numero + 1</code>). Si no, el bucle no termina nunca. Para pararlo, pulsa el botón rojo <strong>Stop</strong>: sale en el sitio de Run mientras el programa está en marcha. Después arregla el bucle.</p>
 </div>
 
 <h2>Del bloque al <code>while</code></h2>
@@ -136,7 +136,12 @@ Adivina el número (1-50): 12
 Demasiado bajo
 Adivina el número (1-50): 18
 ¡Has acertado!</code></pre>
-  <p><strong>Está bien si…</strong> ☐ el número cambia cada vez que pulsas Run ☐ las pistas no se equivocan nunca de sentido ☐ al acertar, el programa termina. Guárdalo como <code>tarea8.py</code> y súbelo a Google Classroom.</p>
+  <p><strong>Está bien si…</strong> ☐ el número cambia cada vez que pulsas Run ☐ las pistas no se equivocan nunca de sentido ☐ al acertar, el programa termina.</p>
+  <p><strong>¿Cómo lo compruebas, si el número no se ve?</strong> Mientras pruebas, muéstralo justo después de crearlo. Por ejemplo, con un dado:</p>
+<pre><code>dado = random.randint(1, 6)
+print(&quot;PRUEBA:&quot;, dado)</code></pre>
+  <p>Así ves si cambia en cada Run. Y puedes escribir a propósito un número más alto, uno más bajo y el bueno, y mirar si la pista es la que toca. Antes de entregar, borra la línea del <code>print</code> de prueba.</p>
+  <p>Guárdalo como <code>tarea8.py</code> y súbelo a Google Classroom.</p>
 </div>
 
 <div class="bloque bloque-formula">

@@ -61,14 +61,24 @@
 <h2>Cómo trabajar el reto (4 pasos)</h2>
 <div class="bloque bloque-nota">
   <ol>
-    <li><strong>Elige</strong> una misión (la que más te guste). Solo una.</li>
-    <li><strong>Planifica</strong>: lee sus pasos y piensa qué variables y qué estructuras (<code>if</code>, <code>while</code>…) vas a necesitar.</li>
+    <li><strong>Elige</strong> una misión. Solo una. Debajo tienes una tabla que te ayuda.</li>
+    <li><strong>Planifica</strong>: lee sus pasos y piensa qué variables y qué estructuras (<code>if</code>, <code>while</code>…) vas a necesitar. Puedes apuntarlo en un comentario con <code>#</code>, al principio del programa.</li>
     <li><strong>Programa poco a poco</strong>: escribe unas líneas, pulsa «Run», comprueba que funcionan, y sigue. No lo escribas todo de golpe.</li>
     <li><strong>Prueba y entrega</strong>: pruébalo de principio a fin, descárgalo como <code>reto_final.py</code> y súbelo a Google Classroom.</li>
   </ol>
 </div>
 
 <h2>Elige tu misión</h2>
+<p>Las cuatro pueden llegar a la nota más alta. La tabla dice qué vas a usar en cada una y a qué tarea se parece. Elige una que te guste y cuyas órdenes ya sepas usar. Si dudas entre dos, quédate con la que se parezca a la tarea que mejor te salió: tienes una sola clase para hacerla.</p>
+<table class="tabla-datos">
+  <thead><tr><th>Misión</th><th>Vas a usar</th><th>Se parece a</th></tr></thead>
+  <tbody>
+    <tr><td>1 · Chatbot</td><td><code>input()</code>, un <code>if</code> y unir textos con <code>+</code></td><td>Tareas 5 y 6</td></tr>
+    <tr><td>2 · Aventura</td><td><code>input()</code>, <code>.lower()</code> e <code>if</code> / <code>elif</code> / <code>else</code></td><td>Tarea 6</td></tr>
+    <tr><td>3 · Adivina el número</td><td>Azar, <code>while True</code>, <code>break</code> y un contador</td><td>Tarea 8</td></tr>
+    <tr><td>4 · Piedra, papel, tijera</td><td>Azar, una lista e <code>if</code> con <code>and</code> y <code>or</code></td><td>Tareas 6 y 8</td></tr>
+  </tbody>
+</table>
 
 <div class="bloque bloque-resuelto">
   <p class="bloque-titulo">Misión 1 · El chatbot parlanchín</p>
@@ -90,7 +100,7 @@ else:
     print(&quot;Buen color, &quot; + nombre + &quot;.&quot;)
 print(&quot;Vale, te llamas &quot; + nombre + &quot;, tienes &quot; + edad + &quot; años y te gusta el &quot; + color + &quot;. ¡Entendido!&quot;)</code></pre>
   <p>La edad no se convierte con <code>int()</code> porque solo se muestra; si la convirtieras, no podrías unirla con <code>+</code> a un texto.</p>
-  <p><strong>Amplía (Nivel Pro):</strong> añade más preguntas y un mensaje final con más personalidad.</p>
+  <p><strong>Amplía (Nivel Pro):</strong> añade al menos dos preguntas más. Una de ellas tiene que cambiar lo que contesta el chatbot, y el resumen final tiene que usarlas.</p>
 </div>
 
 <div class="bloque bloque-resuelto">
@@ -167,17 +177,32 @@ else:
   </tbody>
 </table>
 <p>Lo tienes también en la hoja <a href="../content/resources/que_miramos_python.pdf" target="_blank" rel="noopener">Qué miramos al corregir (PDF)</a>, junto con lo que se mira en las tareas.</p>
+<p><strong>¿Qué es una mejora tuya?</strong> Algo que tu programa hace, que se nota al usarlo y que los pasos de la misión no piden. Imagina un programa que dice cuánto cuesta la entrada del cine según la edad. Que pregunte si tienes descuento y baje el precio es una mejora. Cambiar un texto por otro, no. Con una mejora, o con el nivel Pro, es suficiente. Apúntala en el comentario del principio, para que yo la encuentre: <code># Mejora: pregunta si hay descuento</code>.</p>
+<p>Déjala para el final, cuando lo básico funcione. Antes de empezarla, guarda una copia con el nombre <code>reto_basico.py</code>. Si la mejora se estropea, abre esa copia (<strong>File → Upload from disk…</strong>), guárdala como <code>reto_final.py</code> y entrégala.</p>
+<p><strong>¿Cuándo se entiende un mensaje?</strong> Cuando quien usa el programa sabe qué escribir sin mirar el código. <code>"Escribe tu edad, solo el número: "</code> se entiende; <code>"Dato: "</code>, no.</p>
+
+<h2>Tus tres pruebas</h2>
+<p>Una prueba es usar tu programa una vez, de principio a fin. Antes de pulsar Run, piensa qué tiene que salir. Si sale otra cosa, arréglalo y repite la prueba. Haz estas tres:</p>
+<ol>
+  <li><strong>Un caso normal:</strong> contestas lo que el programa espera.</li>
+  <li><strong>Otro caso normal, por otro camino:</strong> otra rama del <code>if</code> u otro final.</li>
+  <li><strong>Un caso raro:</strong> una opción que no existe, un empate, un número fuera de rango o pulsar <kbd>Enter</kbd> sin escribir nada. El programa tiene que seguir o avisar, no pararse con un error.</li>
+</ol>
+<p>Donde tu programa pide un número, escribe siempre un número, aunque sea absurdo. Con una palabra, o si lo dejas vacío, saldrá <code>ValueError</code>, y evitar ese error no lo hemos visto.</p>
+<p><strong>Si tu misión usa el azar</strong> (3 y 4), no sabes qué va a salir. Mientras pruebas, pon un valor fijo en lugar del azar. Por ejemplo, con un dado:</p>
+<pre><code>dado = 4        # PRUEBA: luego vuelvo a poner random.randint(1, 6)</code></pre>
+<p>Así puedes ganar, perder o empatar a propósito. Antes de entregar, vuelve a poner el azar y ejecútalo una vez más.</p>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Entrega del reto final</p>
   <ol>
     <li>Empieza tu programa con un <strong>comentario</strong> que diga qué misión has elegido y qué hace.</li>
-    <li>Pruébalo con <strong>tres entradas distintas</strong>, una de ellas rara, y apúntalas al final en un <strong>comentario de pruebas</strong>. Por ejemplo, en la misión 2:
+    <li>Pruébalo con <strong>tres entradas distintas</strong>, una de ellas rara, y apúntalas al final en un <strong>comentario de pruebas</strong>: qué escribiste y qué salió. Si el programa hace varias preguntas, pon todas las respuestas, separadas por comas. Por ejemplo, en el programa de la entrada del cine:
 <pre><code># PRUEBAS
-# 1) Escribí: roja  -&gt; Salió: ¡Fuego! Vuelve a intentarlo.
-# 2) Escribí: AZUL  -&gt; Salió: Encuentras un tesoro. ¡Ganas!
-# 3) Escribí: verde -&gt; Salió: Esa puerta no existe...  (respuesta inesperada)</code></pre></li>
-    <li>Guárdalo como <code>reto_final.py</code>, súbelo a su tarea de Google Classroom y pulsa <strong>Entregar</strong> antes de que acabe la clase, aunque no esté terminado: el reto se hace y se entrega en esta sesión.</li>
+# 1) Escribí: 10 -&gt; Salió: Entrada infantil, 5 euros
+# 2) Escribí: 40 -&gt; Salió: Entrada normal, 8 euros
+# 3) Escribí: -3 -&gt; Salió: Esa edad no existe  (caso raro)</code></pre></li>
+    <li>Guárdalo como <code>reto_final.py</code> (<strong>File → Save file to disk…</strong>), súbelo a su tarea de Google Classroom y pulsa <strong>Entregar</strong> antes de que acabe la clase, aunque no esté terminado: el reto se hace y se entrega en esta sesión.</li>
   </ol>
 </div>
 

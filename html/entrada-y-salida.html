@@ -93,6 +93,7 @@ print(a + a)          # Muestra: 22   (ha pegado dos textos, no ha sumado)</code
   <pre><code>edad = int(input(&quot;¿Cuántos años tienes? &quot;))
 print(&quot;El año que viene tendrás&quot;, edad + 1)</code></pre>
   <p>La primera línea se lee de dentro afuera: <code>input()</code> pregunta, <code>int()</code> convierte la respuesta en número y <code>=</code> lo guarda en <code>edad</code>. <strong>Solo se convierten los números.</strong> Un nombre es texto y se queda como está.</p>
+  <p><strong>¿Cuál de los dos uso?</strong> Pregúntate si la respuesta puede llevar decimales. Los años que tienes o las veces que se repite algo no los llevan: <code>int()</code>. Un precio o un peso, sí: <code>float()</code>. Si usas <code>int()</code> y alguien escribe <code>2.5</code>, sale un error. Y al escribir en la TERMINAL, los decimales también van con punto: con <code>2,5</code> falla hasta <code>float()</code>.</p>
 
 <h2>Los dos errores de esta página</h2>
 <p><strong>Sumar texto y número.</strong> Si olvidas convertir y haces una cuenta, Python se queja con un <code>TypeError</code> («tipo equivocado»): «solo puedo unir texto con texto». En el mensaje, <code>str</code> quiere decir texto, e <code>int</code>, número entero. La marca 1 es lo que escribió el usuario; la 2, la última línea, que dice el tipo de error.</p>
