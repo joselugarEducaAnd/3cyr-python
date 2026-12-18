@@ -90,16 +90,10 @@
     <li>Usa <strong>al menos un <code>if</code></strong> para que el chatbot conteste algo distinto según una respuesta (por ejemplo, según el color).</li>
     <li>Al final, muestra un <strong>resumen</strong> que use todas las variables, uniendo textos con <code>+</code>.</li>
   </ol>
-  <p><strong>Ejemplo de cómo podría terminar:</strong></p>
-  <pre><code>nombre = input(&quot;¿Cómo te llamas? &quot;)
-edad = input(&quot;¿Cuántos años tienes? &quot;)
-color = input(&quot;¿Cuál es tu color favorito? &quot;)
-if color.lower() == &quot;azul&quot;:
-    print(&quot;¡Como el cielo!&quot;)
-else:
-    print(&quot;Buen color, &quot; + nombre + &quot;.&quot;)
-print(&quot;Vale, te llamas &quot; + nombre + &quot;, tienes &quot; + edad + &quot; años y te gusta el &quot; + color + &quot;. ¡Entendido!&quot;)</code></pre>
-  <p>La edad no se convierte con <code>int()</code> porque solo se muestra; si la convirtieras, no podrías unirla con <code>+</code> a un texto.</p>
+  <p><strong>Así se une un texto con una respuesta.</strong> El ejemplo es de una pizzería. En tu chatbot, las preguntas y lo que contesta los pones tú:</p>
+  <pre><code>masa = input(&quot;¿Masa fina o gruesa? &quot;)
+print(&quot;Marchando una pizza de masa &quot; + masa + &quot;.&quot;)</code></pre>
+  <p>Con <code>+</code> solo se unen textos: si conviertes una respuesta con <code>int()</code>, ya no podrás unirla así.</p>
   <p><strong>Amplía (Nivel Pro):</strong> añade al menos dos preguntas más. Una de ellas tiene que cambiar lo que contesta el chatbot, y el resumen final tiene que usarlas.</p>
 </div>
 
@@ -113,16 +107,11 @@ print(&quot;Vale, te llamas &quot; + nombre + &quot;, tienes &quot; + edad + &qu
     <li>Usa <code>if</code>, <code>elif</code> y <code>else</code> para que <strong>cada opción lleve a un final diferente</strong>.</li>
     <li>Usa <code>.lower()</code> sobre la respuesta para que dé igual si el jugador escribe en mayúsculas o minúsculas.</li>
   </ol>
-  <p><strong>Ejemplo del esqueleto:</strong></p>
-  <pre><code>print(&quot;Estás ante dos puertas.&quot;)
-puerta = input(&quot;¿Eliges la ROJA o la AZUL? &quot;).lower()
-if puerta == &quot;roja&quot;:
-    print(&quot;¡Fuego! Vuelve a intentarlo.&quot;)
-elif puerta == &quot;azul&quot;:
-    print(&quot;Encuentras un tesoro. ¡Ganas!&quot;)
-else:
-    print(&quot;Esa puerta no existe...&quot;)</code></pre>
-  <p>El <code>.lower()</code> va pegado al <code>input()</code>: así la respuesta se guarda ya en minúsculas y basta con compararla con <code>"roja"</code> y <code>"azul"</code>.</p>
+  <p><strong>Así se compara una respuesta sin que importen las mayúsculas.</strong> El ejemplo es de un restaurante. En tu aventura, la historia y los caminos los pones tú:</p>
+  <pre><code>postre = input(&quot;¿Quieres postre? &quot;).lower()
+if postre == &quot;sí&quot;:
+    print(&quot;Te traigo la carta.&quot;)</code></pre>
+  <p>El <code>.lower()</code> va pegado al <code>input()</code>: así la respuesta se guarda ya en minúsculas y basta con compararla con <code>"sí"</code>.</p>
   <p><strong>Amplía (Nivel Pro):</strong> anida una decisión: si el jugador elige un camino, hazle <em>otra</em> pregunta dentro de ese <code>if</code>.</p>
 </div>
 
@@ -152,15 +141,11 @@ else:
     <li>Haz que el ordenador elija con <code>random.choice(opciones)</code>.</li>
     <li>Muestra las dos jugadas y decide el ganador con <code>if</code>/<code>elif</code>/<code>else</code>. Para saber cuándo ganas, combina condiciones con <code>and</code> y <code>or</code>.</li>
   </ol>
-  <p><strong>Pista para el empate y la victoria:</strong></p>
-  <pre><code>if jugador == cpu:
-    print(&quot;¡Empate!&quot;)
-elif (jugador == &quot;piedra&quot; and cpu == &quot;tijera&quot;) or \
-     (jugador == &quot;papel&quot; and cpu == &quot;piedra&quot;) or \
-     (jugador == &quot;tijera&quot; and cpu == &quot;papel&quot;):
-    print(&quot;¡Ganas tú!&quot;)
-else:
-    print(&quot;¡Gana la máquina!&quot;)</code></pre>
+  <p><strong>Así se juntan condiciones con <code>and</code> y <code>or</code>.</strong> El ejemplo dice si hoy hay piscina, que es los lunes por la tarde y los miércoles por la mañana:</p>
+  <pre><code>if (dia == &quot;lunes&quot; and turno == &quot;tarde&quot;) or \
+   (dia == &quot;miércoles&quot; and turno == &quot;mañana&quot;):
+    print(&quot;Hoy hay piscina.&quot;)</code></pre>
+  <p>Para tu juego, apunta primero en un comentario con qué parejas ganas tú. Después, conviértelas en una condición como esa. Y acuérdate del empate.</p>
   <p>La barra <code>\</code> al final de una línea le dice a Python que la orden sigue en la línea de abajo (es la tecla de la izquierda del <kbd>1</kbd> con <kbd>AltGr</kbd>). <code>random.choice(opciones)</code> elige al azar uno de los elementos de la lista.</p>
   <p><strong>Amplía (Nivel Pro):</strong> mete el juego en un <code>while True</code> con un marcador de puntos y pregunta al final de cada ronda si quiere «jugar otra vez».</p>
 </div>
