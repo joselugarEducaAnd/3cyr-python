@@ -109,9 +109,9 @@ print(&quot;Marchando una pizza de masa &quot; + masa + &quot;.&quot;)</code></p
   </ol>
   <p><strong>Así se compara una respuesta sin que importen las mayúsculas.</strong> El ejemplo es de un restaurante. En tu aventura, la historia y los caminos los pones tú:</p>
   <pre><code>postre = input(&quot;¿Quieres postre? &quot;).lower()
-if postre == &quot;sí&quot;:
+if postre == &quot;si&quot; or postre == &quot;sí&quot;:
     print(&quot;Te traigo la carta.&quot;)</code></pre>
-  <p>El <code>.lower()</code> va pegado al <code>input()</code>: así la respuesta se guarda ya en minúsculas y basta con compararla con <code>"sí"</code>.</p>
+  <p>El <code>.lower()</code> va pegado al <code>input()</code>: así la respuesta se guarda ya en minúsculas. Pero <code>.lower()</code> no quita las tildes, y para Python <code>"si"</code> y <code>"sí"</code> son textos distintos: por eso se compara con los dos.</p>
   <p><strong>Amplía (Nivel Pro):</strong> anida una decisión: si el jugador elige un camino, hazle <em>otra</em> pregunta dentro de ese <code>if</code>.</p>
 </div>
 
