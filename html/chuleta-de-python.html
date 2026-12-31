@@ -130,9 +130,9 @@ if &quot;o&quot; in texto:           # ¿está la letra en el texto?
     <li><code>SyntaxError</code>: mal escrito. Faltan comillas, paréntesis o los <strong>dos puntos</strong> al final de <code>if</code>, <code>for</code>, <code>while</code> o <code>def</code>, o comparas con un solo <code>=</code> (se compara con <code>==</code>).</li>
     <li><code>IndentationError</code>: falta (o sobra) la <strong>sangría</strong> de lo que va dentro.</li>
     <li><code>NameError</code>: un nombre mal escrito o una variable que todavía no existe.</li>
-    <li><code>TypeError</code>: cuentas con lo que da <code>input()</code> sin convertirlo con <code>int()</code> o <code>float()</code>.</li>
+    <li><code>TypeError</code>: casi siempre, has hecho una cuenta o una comparación (<code>&gt;</code>, <code>&lt;</code>…) con lo que da <code>input()</code> sin convertir. Conviértelo con <code>int()</code> o <code>float()</code>.</li>
     <li><code>ValueError</code>: el usuario escribió una palabra donde iba un número.</li>
-    <li>Sin mensaje de error, pero sale mal: <code>total = 0</code> dentro del bucle, o el <code>print</code> del total con sangría.</li>
+    <li>Sin mensaje de error, pero sale mal: <code>total = 0</code> dentro del bucle, el <code>print</code> del total con sangría, o sumar dos respuestas de <code>input()</code> sin convertirlas: Python las pega (4 y 6 dan 46).</li>
   </ul>
   <p>Con capturas y cómo se arregla cada uno: <a href="../content/resources/errores_frecuentes_python.pdf" target="_blank" rel="noopener">Errores frecuentes (PDF)</a>.</p>
 </div>
