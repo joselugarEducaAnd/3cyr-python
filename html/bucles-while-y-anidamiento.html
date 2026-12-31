@@ -119,6 +119,7 @@ print(&quot;Total de puntos:&quot;, total)</code></pre>
 
 <h2>Anidamiento</h2>
 <p>Como los <code>for</code>, los <code>while</code> y los <code>if</code> se pueden <strong>anidar</strong> (meter unos dentro de otros). Ya lo has hecho: en la contraseña hay un <code>if</code> <strong>dentro</strong> de un <code>while</code>. Por eso el <code>print("Correcta…")</code> lleva 8 espacios: está dos niveles hacia dentro.</p>
+<p>Si metes un bucle dentro de otro, <code>break</code> sale solo del bucle en el que está escrito; el de fuera sigue.</p>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea 8 · Adivina el número</p>
@@ -129,18 +130,18 @@ print(&quot;Total de puntos:&quot;, total)</code></pre>
     <li>En cada intento, di si es <strong>demasiado alto</strong>, <strong>demasiado bajo</strong> o si ha <strong>acertado</strong> (y entonces <code>break</code>).</li>
   </ol>
   <p><strong>Amplía (opcional):</strong> cuenta los intentos y, al acertar, muestra cuántos ha necesitado.</p>
-  <p><strong>Una partida se ve así</strong> (el secreto cambia cada vez):</p>
+  <p><strong>Una partida se ve así</strong> (el secreto se elige al azar en cada partida):</p>
 <pre><code>Adivina el número (1-50): 25
 Demasiado alto
 Adivina el número (1-50): 12
 Demasiado bajo
 Adivina el número (1-50): 18
 ¡Has acertado!</code></pre>
-  <p><strong>Está bien si…</strong> ☐ el número cambia cada vez que pulsas Run ☐ las pistas no se equivocan nunca de sentido ☐ al acertar, el programa termina.</p>
+  <p><strong>Está bien si…</strong> ☐ el número sale al azar cada vez que pulsas Run (alguna vez puede repetirse) ☐ las pistas no se equivocan nunca de sentido ☐ al acertar, el programa termina.</p>
   <p><strong>¿Cómo lo compruebas, si el número no se ve?</strong> Mientras pruebas, muéstralo justo después de crearlo. Por ejemplo, con un dado:</p>
 <pre><code>dado = random.randint(1, 6)
 print(&quot;PRUEBA:&quot;, dado)</code></pre>
-  <p>Así ves si cambia en cada Run. Y puedes escribir a propósito un número más alto, uno más bajo y el bueno, y mirar si la pista es la que toca. Antes de entregar, borra la línea del <code>print</code> de prueba.</p>
+  <p>Pulsa Run varias veces: tiene que ir cambiando, aunque alguna vez se repita. Y puedes escribir a propósito un número más alto, uno más bajo y el bueno, y mirar si la pista es la que toca. Antes de entregar, borra la línea del <code>print</code> de prueba.</p>
   <p>Guárdalo como <code>tarea8.py</code> y súbelo a Google Classroom.</p>
 </div>
 
